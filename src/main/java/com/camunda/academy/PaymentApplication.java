@@ -17,8 +17,8 @@ public class PaymentApplication {
     private static String CAMUNDA_TOKEN_AUDIENCE = "zeebe.camunda.io";
     private static String CAMUNDA_REST_ADDRESS = "https://jfk-1.zeebe.camunda.io/9424a67c-2e2f-4845-a068-34af6e38886c";
     private static String CAMUNDA_GRPC_ADDRESS = "https://9424a67c-2e2f-4845-a068-34af6e38886c.jfk-1.zeebe.camunda.io:443";
-    private static String CAMUNDA_CLIENT_ID = "TkBWahN9JR-YGU7cEnGbRoNtjyE18qi4";
-    private static String CAMUNDA_CLIENT_SECRET = "1C5gkRcNzdt1o5ip4AuCLrSpk0~kbDXc00YVf4BLr18nuk6Ib0YgLA~FYXMDA1Ak";
+    private static String CAMUNDA_CLIENT_ID = "*********";
+    private static String CAMUNDA_CLIENT_SECRET = "***********";
     public static void main(String[] args) {
         System.out.println("Client OK");
         final OAuthCredentialsProvider credentialsProvider = new OAuthCredentialsProviderBuilder()
